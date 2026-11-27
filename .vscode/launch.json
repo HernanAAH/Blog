@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-BlogonlineApplication<blogonline>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.tdcfinal.blogonline.BlogonlineApplication",
+            "projectName": "blogonline",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
